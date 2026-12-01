@@ -1,0 +1,19 @@
+# CBA — Continuous Behavioral Authentication
+# Зависимости проекта
+
+# Перехват ввода (Windows + Linux X11)
+pynput>=1.7.6
+
+# Обработка данных
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Машинное обучение
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Графики
+matplotlib>=3.7.0
+
+# --- Linux-only (раскомментировать при необходимости) ---
+# evdev>=1.6.0    # Для Wayland / Astra Linux
